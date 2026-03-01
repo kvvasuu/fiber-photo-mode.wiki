@@ -7,4 +7,4 @@ This page describes what `fiber-photo-mode` is, what problem it solves, its key 
 - **High-resolution screenshot capture** independent of canvas size and pixel ratio
 - **Post-processing effects** (Bloom, Vignette, Chromatic Aberration, Grain, Hue/Saturation, Brightness/Contrast)
 - **Real-world camera parameters** — aperture, focal length, focus distance — applied to the Three.js camera
-- **Depth-of-field with autofocus** via depth picking
+- **Depth-of-field with autofocus**
