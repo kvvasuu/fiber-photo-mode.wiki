@@ -1,8 +1,6 @@
-# Overview
-
 This page describes what `fiber-photo-mode` is, what problem it solves, its key capabilities, and the high-level structure of its codebase. For step-by-step integration instructions, see [Getting Started](/kvvasuu/fiber-photo-mode/1.1-getting-started). For the full public API reference, see [Public API](/kvvasuu/fiber-photo-mode/2-public-api).
 
-## What Is fiber-photo-mode?
+# What Is fiber-photo-mode?
 
 `fiber-photo-mode` is a React Three Fiber library that adds photo mode and screenshot capture functionality to 3D scenes. It provides:
 
