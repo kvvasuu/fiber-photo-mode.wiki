@@ -1,6 +1,4 @@
-# PhotoMode Library
-
-> All components must be rendered **inside** a React Three Fiber `<Canvas>`. They do not render visible geometry – they set up post-processing effects, focus handling, and camera controls.
+All components must be rendered **inside** a React Three Fiber `<Canvas>`. They do not render visible geometry – they set up post-processing effects, focus handling, and camera controls.
 
 ---
 
