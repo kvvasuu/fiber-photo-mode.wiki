@@ -124,10 +124,3 @@ setEffect("bloom", 0.6);
 // Reset all effects
 resetEffects();
 ```
-
----
-
-## Notes
-
-- All hooks can be used **anywhere in the React tree**, inside or outside `<Canvas>`.  
-- `takeScreenshot` from `usePhotoMode` returns `null` if `<PhotoMode>` is not yet mounted.
