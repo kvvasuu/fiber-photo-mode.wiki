@@ -23,6 +23,16 @@ Root component for the photo mode. Enables post-processing effects and allows ta
 **Description:**  
 Handles automatic or manual focus in the scene.
 
+**Props:**
+
+
+| Prop            | Description                                                                                          |
+|-----------------|------------------------------------------------------------------------------------------------------|
+| initialAutoFocus  | Sets initial autoFocus state. |
+| initialDOFEnabled   | Sets initial DOFEnabled state.                             |
+| initialAperture      | Sets initial aperture value.                                      |
+| initialFocusDistance      | Sets initial focusDistance value.                            |
+
 **Behavior:**
 
 | State                               | Behavior                              |
