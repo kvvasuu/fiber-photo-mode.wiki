@@ -48,4 +48,9 @@ Handles automatic or manual focus in the scene.
 **Description:**  
 Provides orbit, pan, and zoom camera controls using `CameraControls` from `@react-three/drei`. Saves and restores camera state when photo mode is toggled.  
 
-All props come from `CameraControlsProps` from `@react-three/drei`. There are no additional custom props.
+
+| Prop            | Description                                                                                          |
+|-----------------|------------------------------------------------------------------------------------------------------|
+| restoreOnClose  | Controls whether the user's camera state is restored after leaving photo mode. Default: `true` |
+| animate  | Determines whether the camera zoom restoration should be animated. Default: `true`                       |                               |
+| ...props        | Forwarded to `<CameraControls />` - `CameraControlsProps` from `@react-three/drei`                       |
