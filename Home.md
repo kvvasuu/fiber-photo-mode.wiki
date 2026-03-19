@@ -2,7 +2,7 @@
 
 `fiber-photo-mode` is a React Three Fiber library that adds photo mode and screenshot capture functionality to 3D scenes. It provides:
 
-- **High-resolution screenshot capture** independent of canvas size and pixel ratio. It also 
+- **High-resolution screenshot capture** independent of canvas size and pixel ratio.
 - **Post-processing effects** (Bloom, Vignette, Chromatic Aberration, Grain, Hue/Saturation, Brightness/Contrast).
 - **Real-world camera parameters** — aperture, focal length, focus distance — applied to the Three.js camera.
 - **Depth-of-field with autofocus**.
