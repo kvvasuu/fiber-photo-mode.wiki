@@ -1,3 +1,16 @@
+## Selectors
+
+`usePhotoMode`, `usePhotoModeCamera`, and `usePhotoModeEffects` all accept an optional selector function, similar to `useThree` from `@react-three/fiber`:
+
+```tsx
+const setFocalLength = usePhotoModeCamera((state) => state.setFocalLength);
+const togglePhotoMode = usePhotoMode((state) => state.togglePhotoMode);
+```
+
+A component using a selector only re-renders when the *selected* value changes, instead of on every change to the underlying store. This matters most for action functions (setters, togglers) — they're referentially stable, so selecting one means the component effectively never re-renders because of that hook. Calling any of these hooks with no arguments still returns the full object described below, exactly as before.
+
+---
+
 ## `usePhotoMode`
 
 **Description:**  
@@ -47,7 +60,7 @@ Provides read and write access to camera parameters. Drives `<CameraController>`
 | Name           | Description                                           |
 |----------------|-------------------------------------------------------|
 | focalLength     | Current focal length (mm). Clamped between 4–300.   |
-| aperture        | Current f-stop value (1–22).                        |
+| aperture        | Current f-stop value (1–30).                        |
 | focusDistance   | Focus plane distance in world units.                |
 | rotation        | Camera roll in degrees (-180 to 180).                              |
 | DOFEnabled      | Whether depth-of-field effect is active.            |
@@ -58,6 +71,7 @@ Provides read and write access to camera parameters. Drives `<CameraController>`
 | setRotation     | `(value: number) => void` – Updates camera roll.    |
 | toggleDOF       | `(value?: boolean) => void` – Toggles DOF effect. If `value` is provided, sets state to that boolean. If omitted, flips the current state.                 |
 | toggleAutoFocus | `(value?: boolean) => void` – Toggles automatic focus. If `value` is provided, sets state to that boolean. If omitted, flips the current state.            |
+| resetCamera     | `() => void` – Resets focalLength, aperture, and focusDistance to their initial values.                    |
 
 **Usage Example:**
 
